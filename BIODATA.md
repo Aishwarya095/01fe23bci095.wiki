@@ -3,7 +3,8 @@
 |Name:|Aishwarya Appannagol |
 |Address:|Jamkhandi,Bagalkot|
 |Email:|01fe23bci095@kletech.ac.in|
-|Interests:|Reading |
+|Interests:|Reading, Photography, Music, Sketching ,Gaming|
 |Special skills:|none|
 |GitHub:|https://github.com/Aishwarya095/01fe23bci095|
 |LinkedIn:|NA|
+
